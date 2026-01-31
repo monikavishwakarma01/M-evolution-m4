@@ -1,7 +1,8 @@
-import express from 'express';
+import express from 'express'
+import { addUsers  } from '../controllers/user.controller.js';
 const router = express.Router();
 
 
-router.get('/users/user' )
+router.post('/users/customer', addUsers )
 
 export default router;

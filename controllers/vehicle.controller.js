@@ -1,4 +1,5 @@
 import supabase from '@supabase/supabase-js';
+import { supabase } from './../config/supabase.js';
 
 export const addvehicle = async(req,res)=>{
   const {  ownerid, name, rate_per_km, registration_number } = req.body;

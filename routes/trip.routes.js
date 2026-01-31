@@ -8,9 +8,9 @@ import{
 
 const router  = express.Router();
 
-router.post('/trip/create', createTrip);
-router.get("/trip/:id", getTripById);
-router.put('/trip/update/:id', updateTrip);
-router.delete('/trip/delete/:id', deleteTrip);
+router.post('/trips/create', createTrip);
+router.get("/trips/:id", getTripById);
+router.put('/trips/update/:id', updateTrip);
+router.delete('/trips/delete/:id', deleteTrip);
 
 export default router;
