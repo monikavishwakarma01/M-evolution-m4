@@ -7,7 +7,7 @@ create table users(
   name text not null,
   email unique not null,
   password text not null,
-  role text not null,
+  role select default customer,
   created_at timestamp default now()
 )
 ```
